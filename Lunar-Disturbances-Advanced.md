@@ -101,3 +101,13 @@ These events will occur any day there is a full moon that day.
 At the beginning of the day, the various items on the beach may be removed as long as `HazardousMoonEvents` is true. The chance each item being removed is controlled by `BeachRemovalChance` (default: 9%).     
 
 Crops have a random chance, set by `CropHaltChance`  (Default:1.5%) to not advance at the end of the day
+
+### Config Patcher Tokens
+
+Lunar Disturbances has 3 tokens it provides:
+
+{{KoihimeNakamura.LunarDisturbances/MoonPhase}} : Current Moon Phase
+{{KoihimeNakamura.LunarDisturbances/MoonRise}}  : Moon rise time
+{{KoihimeNakamura.LunarDisturbances/MoonSet}}   : Moon set time
+
+Due to limitations in CP as of 1 March 2020, it cannot provide a token if it's up since this changes throughout the day.

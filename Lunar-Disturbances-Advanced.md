@@ -106,7 +106,7 @@ Crops have a random chance, set by `CropHaltChance`  (Default:1.5%) to not advan
 
 Lunar Disturbances has 3 tokens it provides:
 
-{{KoihimeNakamura.LunarDisturbances/MoonPhase}} : Current Moon Phase
+{{KoihimeNakamura.LunarDisturbances/MoonPhase}} : Current Moon Phase (the output of this is identical to the API call for string GetPlainCurrMoonPhase - the possible outputs are listed under API.) 
 {{KoihimeNakamura.LunarDisturbances/MoonRise}}  : Moon rise time
 {{KoihimeNakamura.LunarDisturbances/MoonSet}}   : Moon set time
 

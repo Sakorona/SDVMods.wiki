@@ -37,21 +37,21 @@ The moon orbits on two separate cycles
 
 I. A 14 day cycle. The first day of the game is a Waxing Crescent. What this means is that cycle goes this way:
 
-| Day 1           | Day 2          | Day 3         | Day 4         | Day 5          | Day 6          | Day 7     |
-| --------------- | -------------- | ------------- | ------------- | -------------- | -------------- | --------- |
-| Waxing Crescent | Waxing Crescent | Waxing Crescent | First Quarter | Waxing Gibbous | Waxing Gibbous | Full Moon |
+| Day 1           | Day 2           | Day 3           | Day 4           | Day 5           | Day 6            | Day 7     |
+| --------------- | --------------- | --------------- | --------------- | --------------- | ---------------- | --------- |
+| Waxing Crescent | Waxing Crescent | Waxing Crescent | First Quarter   | Waxing Gibbous  | Waxing Gibbous   | Full Moon |
 
-| Day 8          | Day 9          | Day 10        | Day 11          | Day 12          | Day 13          | Day 14   |
-| -------------- | -------------- | ------------- | --------------- | --------------- | --------------- | -------- |
-| Waning Gibbous | Waning Gibbous | Third Quarter | Waning Crescent | Waning Crescent | Waning Crescent | New Moon |
+| Day 8          | Day 9            | Day 10          | Day 11          | Day 12          | Day 13           | Day 14   |
+| -------------- | ---------------- | --------------- | --------------- | --------------- | ---------------- | -------- |
+| Waning Gibbous | Waning Gibbous   | Third Quarter   | Waning Crescent | Waning Crescent | Waning Crescent  | New Moon |
 
-| Day 15          | Day 16         | Day 17        | Day 18        | Day 19         | Day 20         | Day 21    |
-| --------------- | -------------- | ------------- | ------------- | -------------- | -------------- | --------- |
-| Waxing Crescent | Waxing Crescent | Waxing Crescent | First Quarter | Waxing Gibbous | Waxing Gibbous | Full Moon |
+| Day 15          | Day 16          | Day 17          | Day 18          | Day 19          | Day 20           | Day 21    |
+| --------------- | --------------- | --------------- | --------------- | --------------- | ---------------- | --------- |
+| Waxing Crescent | Waxing Crescent | Waxing Crescent | First Quarter   | Waxing Gibbous  | Waxing Gibbous   | Full Moon |
 
-| Day 22         | Day 23         | Day 24        | Day 25          | Day 26          | Day 27          | Day 28   |
-| -------------- | -------------- | ------------- | --------------- | --------------- | --------------- | -------- |
-| Waning Gibbous | Waning Gibbous | Third Quarter | Waning Crescent | Waning Crescent | Waning Crescent | New Moon |
+| Day 22         | Day 23           | Day 24          | Day 25          | Day 26          | Day 27           | Day 28   |
+| -------------- | ---------------- | --------------- | --------------- | --------------- | ---------------- | -------- |
+| Waning Gibbous | Waning Gibbous   | Third Quarter   | Waning Crescent | Waning Crescent | Waning Crescent  | New Moon |
 
 This means that new moon events will occur on the 14th and 28th of each month, and full moon events on the 7th and 21st of every month.
 

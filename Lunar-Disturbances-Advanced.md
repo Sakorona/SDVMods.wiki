@@ -6,7 +6,7 @@ On a new moon, as long as eclipses are turned on in the config file, and the rol
 
 ## Blood Moon Mechanics
 
-Blood moon can only happen right now on a full moon, and if the odds are less than the configured odds in the configuration. Prior to 1.2, chances occur at `0930 (9:30 AM)`, `0950 (9:50 AM)`, `1010 (10:10 AM)` on a full moon day. Post 1.2, it checks at 6am, three times.
+Blood moon can only happen right now on a full moon, and if the odds are less than the configured odds in the configuration. Prior to 1.2, chances occur at `0930 (9:30 AM)`, `0950 (9:50 AM)`, `1010 (10:10 AM)` on a full moon day. Post 1.2, it checks at 6am.
 
 Also, it'll only happen if `HazardousMoonEvents` is toggled on in the config. 
 

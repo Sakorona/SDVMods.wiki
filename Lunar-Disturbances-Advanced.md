@@ -55,7 +55,7 @@ I. A 14 day cycle. The first day of the game is a Waxing Crescent. What this mea
 
 This means that new moon events will occur on the 14th and 28th of each month, and full moon events on the 7th and 21st of every month.
 
-II. A 25 day cycle. The first day of the game is a Waxing Crescent. What this means is that cycle goes this way:
+II. [1.2+] A 25 day cycle. The first day of the game is a Waxing Crescent. What this means is that cycle goes this way:
 
 | Day 1           | Day 2           | Day 3           | Day 4           | Day 5           | Day 6            | Day 7     |
 | --------------- | --------------- | --------------- | --------------- | --------------- | ---------------- | --------- |
@@ -88,7 +88,7 @@ The moon rises and sets at certain times. The table contains normalized times to
 | Third Quarter   | 2320 (11:20 PM) | 1300 (1:00 PM)  |
 | Waning Crescent | 0230 (2:30 AM)  | 1540 (3:40 PM)  |
 
-### Special Moons
+### Special Moons [1.2+]
 
 - Walpurgis Moon
 
@@ -134,7 +134,7 @@ At the beginning of the day, the various items on the beach may be removed as lo
 
 Crops have a random chance, set by `CropHaltChance`  (Default:1.5%) to not advance at the end of the day
 
-### Config Patcher Tokens
+### Config Patcher Tokens [1.2+]
 
 Lunar Disturbances has 3 tokens it provides:
 

@@ -6,7 +6,7 @@ On a new moon, as long as eclipses are turned on in the config file, and the rol
 
 ## Blood Moon Mechanics
 
-Blood moon can only happen right now on a full moon, and if the odds are less than the configured odds in the configuration. Chances occur at `0930 (9:30 AM)`, `0950 (9:50 AM)`, `1010 (10:10 AM)` on a full moon day.
+Blood moon can only happen right now on a full moon, and if the odds are less than the configured odds in the configuration. Prior to 1.2, chances occur at `0930 (9:30 AM)`, `0950 (9:50 AM)`, `1010 (10:10 AM)` on a full moon day. Post 1.2, it checks at 6am, three times.
 
 Also, it'll only happen if `HazardousMoonEvents` is toggled on in the config. 
 
@@ -16,7 +16,7 @@ For sanity sake, it won't happen on festivals or wedding days. During a blood mo
 - The worth of all goods bought is up 85%
 - Monsters spawn every 10 real-world seconds as long as your outside.
 - Water color changes.
-- UPCOMING: Talking to villagers inflicts a -40 friendship penalty for the day.
+- [1.1+] Talking to villagers inflicts a -40 friendship penalty for the day.
 
 If Climates of Ferngill is also installed, the fog, or snow, or rain will be blood red during this time.
 
@@ -98,6 +98,8 @@ The moon rises and sets at certain times. The table contains normalized times to
 
 - Harvest Moon
 
+- Spirits Eve Moon
+
 ### Full Moon Events
 
 These events will occur any day there is a full moon that day.
@@ -112,7 +114,7 @@ At the beginning of the day, it will try to add up to 5 items. The default item 
 
 - `586` - Nautilus Fossil (the artifact)
 
-- `587` -  Ampibian Fossil
+- `587` -  Amphibian Fossil
 
 - `589` - Trilobite
 

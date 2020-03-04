@@ -31,6 +31,8 @@ If Climates of Ferngill is also installed, the fog, or snow, or rain will be blo
 Finally, if we have spawned none of the above:
 Spawn a green slime, set to mine level 1 if the combat level is under 4, mine level 100, if it is under 8, and 140 if it is under 10, and 200 if it is over 10. 
 
+**WARNING**: A blood moon will forcibly despawn any slimes outside the slime hatch on end of day!
+
 ## Moon Cycle
 
 The moon orbits on two separate cycles

@@ -55,6 +55,26 @@ I. A 14 day cycle. The first day of the game is a Waxing Crescent. What this mea
 
 This means that new moon events will occur on the 14th and 28th of each month, and full moon events on the 7th and 21st of every month.
 
+II. A 25 day cycle. The first day of the game is a Waxing Crescent. What this means is that cycle goes this way:
+
+| Day 1           | Day 2           | Day 3           | Day 4           | Day 5           | Day 6            | Day 7     |
+| --------------- | --------------- | --------------- | --------------- | --------------- | ---------------- | --------- |
+| Waxing Crescent | Waxing Crescent | Waxing Crescent | Waxing Crescent | Waxing Crescent | First Quarter    | First Quarter |
+
+| Day 8          | Day 9            | Day 10          | Day 11          | Day 12          | Day 13           | Day 14   |
+| -------------- | ---------------- | --------------- | --------------- | --------------- | ---------------- | -------- |
+| Waxing Gibbous | Waxing Gibbous   | Waxing Gibbous  | Waxing Gibbous  | Waxing Gibbous  | Full Moon        | Waning Gibbous |
+
+| Day 15          | Day 16          | Day 17          | Day 18          | Day 19          | Day 20           | Day 21    |
+| --------------- | --------------- | --------------- | --------------- | --------------- | ---------------- | --------- |
+| Waning Gibbous  | Waning Gibbous  | Waning Gibbous  | Waning Gibbous  | Third Quarter   | Waning Crescent  | Waning Crescent |
+
+| Day 22          | Day 23            | Day 24           | Day 25   | Day 26          | Day 27           | Day 28          |
+| --------------  | ----------------  | ---------------  | -------- | --------------- | ---------------- | --------------- |
+| Waning Crescent | Waning Crescent   | Waning Crescent  | New Moon | Waxing Crescent | Waxing Crescent  | Waxing Crescent |
+
+This means it's no longer predictable. Incidentally, this allows for Blue Moons.
+
 The moon rises and sets at certain times. The table contains normalized times to a 24-hour cycle. These times are based off of the Earth's moon.
 
 | Moon Phase      | Moon Rise       | Moon Set        |
@@ -67,6 +87,16 @@ The moon rises and sets at certain times. The table contains normalized times to
 | Waning Gibbous  | 2000 (8:00 PM)  | 1030 (10:30 AM) |
 | Third Quarter   | 2320 (11:20 PM) | 1300 (1:00 PM)  |
 | Waning Crescent | 0230 (2:30 AM)  | 1540 (3:40 PM)  |
+
+### Special Moons
+
+- Walpurgis Moon
+
+- Blue Moon
+
+- Super Moon
+
+- Harvest Moon
 
 ### Full Moon Events
 

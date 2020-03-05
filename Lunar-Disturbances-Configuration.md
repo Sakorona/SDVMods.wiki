@@ -66,6 +66,12 @@ This controls if a given moon will be a supermoon. This mostly enhances any effe
 
 If you don't want this to trigger at all, set it to `0`
 
+### HarvestMoonDoubleGrowChance [1.2+]
+
+This controls if on a harvest moon, crops will grow twice. Valid range: `0` to `1`.
+
+If you don't want this to trigger at all, set it to `0`
+
 ### CropHaltChance
 
 This controls the chance for a crop to not grow that day on a new moon. Defaults to `.015` (1.5%). You can set this to higher, but as a warning to the wise: this happens twice a season, across every crop, the higher chances will effectively mean you are guaranteed it to happen rather than a rare chance on default. (Valid range: `0` to `1`)

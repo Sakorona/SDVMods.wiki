@@ -92,21 +92,23 @@ The moon rises and sets at certain times. The table contains normalized times to
 
 ### Special Moons [1.2+]
 
-- Walpurgis Moon
-
 - Blue Moon
+  The second full moon of every month will be blue. Luck is increased by +2.5%, including events.
 
 - Super Moon
+  Whatever effects on this day will be duplicated if any existed. On a full moon you might see more driftwood..
 
 - Harvest Moon
+  Crops are 3.5* times as likely, and a configurable amount to grow twice.
 
 - Spirits Eve Moon
+ [Spooky, scary~](https://www.youtube.com/watch?v=tWsEupl8S0o)
 
 ### Full Moon Events
 
 These events will occur any day there is a full moon that day.
 
-At the beginning of the day, it will try to add up to 5 items. The default item list is:
+At the beginning of the day, it will try to add up to 8(In 1.2+) items. The default item list is:
 
 - `393` - Coral
 
@@ -124,6 +126,8 @@ At the beginning of the day, it will try to add up to 5 items. The default item 
 
 Once it's done that, you then have a .01% chance to select `392` (Nautlius Shell), and then a 20% chance to select`60` (Emerald). 
 
+Supermoons increase the chances of Emeralds by 10%, and adds up to 15 pieces of wood to the beach.
+
 Once this is done, there is a chance set by `BeachSpawnChance` (default: 35%)) to spawn the item as long as the random tile chosen is clear and placeable.
 
 Crops have a random chance, set by `CropGrowthChance` (Default: 1.5%) to advance an extra day at the end of the day.
@@ -132,11 +136,11 @@ Due to limitations, ghosts may spawn all over the farm as long as it is a combat
 
 ### New Moon Events
 
-These events will occur any day there is a full moon that day.
+These events will occur any day there is a new moon that day.
 
-At the beginning of the day, the various items on the beach may be removed as long as `HazardousMoonEvents` is true. The chance each item being removed is controlled by `BeachRemovalChance` (default: 9%).     
+At the beginning of the day, the various items on the beach may be removed as long as `HazardousMoonEvents` is true. The chance each item being removed is controlled by `BeachRemovalChance` (default: 9%).      
 
-Crops have a random chance, set by `CropHaltChance`  (Default:1.5%) to not advance at the end of the day
+Crops have a random chance, set by `CropHaltChance`  (Default:1.5%) to not advance at the end of the day. A supermoon triples this chance. 
 
 ### Config Patcher Tokens [1.2+]
 

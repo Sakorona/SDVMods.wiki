@@ -13,16 +13,16 @@ The mod looks for keys in the following order:
 
 If it can't find that, it falls back to disposition text.
 * Disposition text:
-   * age_manners_social_timeofday_optimism_health_stamina
-   * age_manners_social_timeofday_optimism_stamina
-   * age_manners_social_timeofday_optimism_health
-   * age_manners_social_timeofday_health_stamina
-   * age_manners_social_timeofday_stamina
-   * age_manners_social_timeofday_health
-   * age_manners_social_health_stamina
-   * age_manners_social_stamina
-   * age_manners_social_health
-   * age_manners_health_stamina
+   * age_manners_social_seasonday_timeofday_optimism_health_stamina
+   * age_manners_social_seasonday_timeofday_optimism_stamina
+   * age_manners_social_seasonday_timeofday_optimism_health
+   * age_manners_social_seasonday_timeofday_health_stamina
+   * age_manners_social_seasonday_timeofday_stamina
+   * age_manners_social_seasonday_timeofday_health
+   * age_manners_social_seasonday_health_stamina
+   * age_manners_social_seasonday_stamina
+   * age_manners_social_seasonday_health
+   * age_manners_health_seasonday_stamina
    * age_manners_stamina
    * age_manners_health
    * age_health_stamina

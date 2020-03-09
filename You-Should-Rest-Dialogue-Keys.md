@@ -8,6 +8,8 @@ The mod looks for keys in the following order:
    * name[heartlevel]_seasonday_healthstatus
    * name_seasonday_staminastatus
    * name_seasonday_healthstatus
+   * name[heartlevel]_staminastatus
+   * name[heartlevel]_healthstatus
 
 If it can't find that, it falls back to disposition text.
 * Disposition text:

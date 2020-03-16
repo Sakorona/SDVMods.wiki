@@ -8,4 +8,5 @@ You can find advanced documentation here as it is written.
 * [[API|Lunar Disturbances API]]
 
 ### You Should Rest
+* [[Structure|You Should Rest Structure]] - Content Pack structure
 * [[Keys|You Should Rest Dialogue Keys]] - This is the keys the mod looks for in a content pack

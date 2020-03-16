@@ -25,6 +25,12 @@ If it can't find that, it falls back to disposition text.
    * age_manners_health_seasonday_stamina
    * age_manners_stamina
    * age_manners_health
+   * age_seasonday_health_stamina
+   * age_seasonday_stamina
+   * age_seasonday_health
+   * age_timeofday_health_stamina
+   * age_timeofday_stamina
+   * age_timeofday_health
    * age_health_stamina
    * age_stamina
    * age_health

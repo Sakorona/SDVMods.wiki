@@ -1,3 +1,5 @@
+**NOTE:** Not all keys are required for every NPC, this simply denotes the fallback.
+
 The mod looks for keys in the following order:
 
 * Specific character dialogue:

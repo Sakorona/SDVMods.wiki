@@ -8,10 +8,13 @@ The mod looks for keys in the following order:
    * name[heartlevel]_seasonday_healthstatus_staminastatus
    * name[heartlevel]_seasonday_staminastatus
    * name[heartlevel]_seasonday_healthstatus
-   * name_seasonday_staminastatus
-   * name_seasonday_healthstatus
+   * name[heartlevel]_healthstatus_staminastatus
    * name[heartlevel]_staminastatus
    * name[heartlevel]_healthstatus
+   * name_seasonday_healthstatus_staminastatus
+   * name_seasonday_staminastatus
+   * name_seasonday_healthstatus
+
 
 If it can't find that, it falls back to disposition text.
 * Disposition text:
@@ -30,12 +33,15 @@ If it can't find that, it falls back to disposition text.
    * age_seasonday_health_stamina
    * age_seasonday_stamina
    * age_seasonday_health
+   * manners_timeofday_health_stamina
+   * manners_timeofday_stamina
+   * manners_timeofday_health
    * age_timeofday_health_stamina
    * age_timeofday_stamina
    * age_timeofday_health
-   * age_health_stamina
-   * age_stamina
-   * age_health
+   * manners_health_stamina
+   * manners_stamina
+   * manners_health
 
 If it can't find all that, it falls back to the default text installed in the mod.
 

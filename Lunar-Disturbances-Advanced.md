@@ -102,7 +102,7 @@ The moon rises and sets at certain times. The table contains normalized times to
   Crops are 3.5* times as likely, and a configurable amount to grow twice.
 
 - Spirits Eve Moon
- [Spooky, scary~](https://www.youtube.com/watch?v=tWsEupl8S0o)
+ [Spooky, scary~](https://www.youtube.com/watch?v=_DsZivjop_s)
 
 ### Full Moon Events
 

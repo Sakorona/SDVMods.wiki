@@ -11,6 +11,7 @@ This is the API signature for Lunar Disturbances
         int GetMoonRise();
         int GetMoonSet();
         bool IsMoonUp(int time);
+        int GetCycleLength();
     }
 ```
 
@@ -55,3 +56,9 @@ Will return the time the moon sets for the current in-game day.
 int time - This should be the same format as the game uses internally (e.g `930`, `1610` or `2620`)
 
 This will determine if the moon is up in the time zone
+
+#### GetCycleLength
+
+Added 1.2.3
+
+This returns the length of the current cycle

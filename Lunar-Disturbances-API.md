@@ -29,6 +29,9 @@ No Parameters (added 1.1.2)
 Returns a `string` of the current phase. This returns phases dependent on the phase:
 Valid Returns: "NewMoon","FullMoon","FirstQuarter","ThirdQuarter","WaningCrescent","WaningGibbous","WaxingGibbous","WaxingCrescent","ErrorMoon" and "ErrorPhase"
 
+(From 1.2.2+)
+"BlueMoon","HarvestMoon","SpiritsMoon","BloodMoon"
+
 #### IsSolarEclipse
 
 No Parameters

@@ -12,6 +12,7 @@ This is the API signature for Lunar Disturbances
         int GetMoonSet();
         bool IsMoonUp(int time);
         int GetCycleLength();
+        float GetBrightnessQuotient();
     }
 ```
 
@@ -59,6 +60,17 @@ This will determine if the moon is up in the time zone
 
 #### GetCycleLength
 
-Added 1.2.3
+Added 1.3
 
-This returns the length of the current cycle
+This returns the length of the current cycle.
+
+#### GetBrightnessQuotient
+This returns a brightness amount relative to a full moon. 
+* Blood Moon, Blue Moon: 200%
+* Harvest Moon: 155%
+* Spirit's Moon: 115%
+* Full Moon: 100%
+* Waning/Waxing Gibbous: 65%
+* Third Quarter, First Quarter: 50%
+* Waning/Waxing Gibbous: 15%
+* New Moon: 2%

@@ -93,13 +93,13 @@ The moon rises and sets at certain times. The table contains normalized times to
 ### Special Moons [1.2+]
 
 - Blue Moon
-  The second full moon of every month will be blue. Luck is increased by +2.5%, including events.
+  The second full moon of every month will be blue. Luck is increased by +2.5%, including events. People buy goods at 17.5% more, and sell for 17.5% less.
 
 - Super Moon
   Whatever effects on this day will be duplicated if any existed. On a full moon you might see more driftwood..
 
 - Harvest Moon
-  Crops are 3.5* times as likely, and a configurable amount to grow twice.
+  Crops are 3.5* times as likely, and a configurable amount to grow twice. People buy goods at 10% more, and sell for 10% less.
 
 - Spirits Eve Moon
  [Spooky, scary~](https://www.youtube.com/watch?v=_DsZivjop_s)

@@ -48,8 +48,8 @@ Values for each token are as follows:
  * name - character name. (the Name property of the character)
  * heartlevel - number of hearts the character has. This uses generic flags for ranges: Acquaintance: 0-2 hearts; Friend 2-6 hearts; Close Friend 6-8 hearts; Best Friends: 8-10 hearts with no flag; Dating: with flag: 8-10 hearts; Married: 10+ hearts (with flag); Platonic Soulmates: 10+ hearts (with no flag. Provided for compatibility)
  * seasonday - the season and day, written [spring4]. NOTE: If day is missing, it'll fall back to generic season automatically.
- * healthstatus - High: >75%, Medium 35-50%, Low 2-25%, Very Low: <2%. Note that Low includes Very Low, but you can write special dialogue for 'near dead'
- * staminastatus - High: >75%, Medium 35-50%, Low 2-25%, Very Low: <2%. Note that Low includes Very Low, , but you can write special dialogue for 'near out'
+ * healthstatus - High: >75%, Medium 35-50%, Low 2-25%, Very Low: <2%. 
+ * staminastatus - High: >75%, Medium 35-50%, Low 2-25%, Very Low: <2%.
  * timeofday - from 0 to 5, 0 is before 7am (early morning), 1 is 7 to noon (morning), 2 is afternoon (noon to the first time it gets dark, which is 6pm in Spring/Summer, 5pm in Fall, and 4pm in Winter. Note that mods such as Dynamic Night Time alter this calculation.). 3 is evening, which lasts for 2 hours. Note, again, that mods such as Dynamic Night Time alter this calculation. 4 is night, which is until 10pm from evening, and 5 is late night, which is past 10pm.
 
 Generic Disposition text follows the same values as listed by base game code.

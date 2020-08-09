@@ -18,6 +18,7 @@ This is the API signature for Lunar Disturbances
         float AlterEclipseOdds();
         void ForceEclipse();
         void ForceEclipseTomorrow();
+        bool IsEclipseTomorrow();
     }
 ```
 
@@ -87,10 +88,13 @@ This returns the time the moon is at it's zenith
 This gets the position on the moon track per the day
 
 #### AlterEclipseOdds
-This alters the eclipse odds. Only for that day - this value is reset every day
+This alters the eclipse odds. Note: this is not reset while the mod is running.
 
 #### ForceEclipse
 This forces the eclipse on the current day
 
-#### ForceEclipse
+#### ForceEclipseTomorrow
 This forces the eclipse on the next day
+
+#### IsEclipseTomorrow
+This will return true if there is an eclipse tomorrow.

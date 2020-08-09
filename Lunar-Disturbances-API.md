@@ -13,6 +13,11 @@ This is the API signature for Lunar Disturbances
         bool IsMoonUp(int time);
         int GetCycleLength();
         float GetBrightnessQuotient();
+        int GetMoonZenith();
+        float GetTrackPosition();
+        float AlterEclipseOdds();
+        void ForceEclipse();
+        void ForceEclipseTomorrow();
     }
 ```
 
@@ -74,3 +79,18 @@ This returns a brightness amount relative to a full moon.
 * Third Quarter, First Quarter: 50%
 * Waning/Waxing Gibbous: 15%
 * New Moon: 2%
+
+#### GetMoonZenith
+This returns the time the moon is at it's zenith
+
+#### GetTrackPosition
+This gets the position on the moon track per the day
+
+#### AlterEclipseOdds
+This alters the eclipse odds. Only for that day - this value is reset every day
+
+#### ForceEclipse
+This forces the eclipse on the current day
+
+#### ForceEclipse
+This forces the eclipse on the next day

@@ -4,6 +4,8 @@
 
 On a new moon, as long as eclipses are turned on in the config file, and the rolled number is under the chance, it'll flip to 'dark all day'. On combat farms, monsters will spawn all day.
 
+As of 1.4: The game calculates the chance of an eclipse the day before. This allows for mods to alter chances, or predict it.
+
 ## Blood Moon Mechanics
 
 Blood moon can only happen right now on a full moon, and if the odds are less than the configured odds in the configuration. Prior to 1.2, chances occur at `0930 (9:30 AM)`, `0950 (9:50 AM)`, `1010 (10:10 AM)` on a full moon day. Post 1.2, it checks at 6am.
@@ -144,10 +146,11 @@ Crops have a random chance, set by `CropHaltChance`  (Default:1.5%) to not advan
 
 ### Config Patcher Tokens [1.2+]
 
-Lunar Disturbances has 3 tokens it provides:
+Lunar Disturbances has 4 tokens it provides:
 
 {{KoihimeNakamura.LunarDisturbances/MoonPhase}} : Current Moon Phase (the output of this is identical to the API call for string GetPlainCurrMoonPhase - the possible outputs are listed under API.) 
 {{KoihimeNakamura.LunarDisturbances/MoonRise}}  : Moon rise time
 {{KoihimeNakamura.LunarDisturbances/MoonSet}}   : Moon set time
+{{KoihimeNakamura.LunarDisturbances/IsEclipse}} : Is it an eclipse outside
 
 Due to limitations in CP as of 1 March 2020, it cannot provide a token if it's up since this changes throughout the day.
